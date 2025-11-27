@@ -1,0 +1,38 @@
+.parent {
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+body {
+    margin: 0;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    animation-name: move-and-circle;
+    animation: visualiseRotate 2s ease-in-out infinite;
+}
+@keyframes visualiseRotate {
+    0% {
+        background-color: blue;
+        transform: rotate(0deg);
+        border-radius: 0%;
+    }
+    50% {
+        background-color: red;
+        transform: rotate(180, scale(2));
+        border-radius: 50%;
+    }
+    100% {
+        background-color: aqua;
+        transform: rotate(360deg);
+        border-radius: 0%;
+}
+} 
